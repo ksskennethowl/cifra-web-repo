@@ -27,7 +27,7 @@
 .hero {
     position: relative;
     min-width: 100vh;
-    background-color: var(--naranja-principal);
+    background: linear-gradient(to right, var(--naranja-principal), var(--naranja-oscuro));
     overflow: hidden;
 }
 
@@ -398,7 +398,6 @@ h1 {
     z-index: 2;
 }
 
-
 /* =================================
    CONTENIDO SOBRE DECORACIONES
 ================================= */
@@ -419,7 +418,126 @@ h1 {
     overflow: hidden;
 }
 
+.main-services {
+    font-family: 'Open Sans', sans-serif !important;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    padding: 35px 20px 60px;
+    box-sizing: border-box;
+    width: 100%;
+}
 
+h2 {
+    margin-top: 5px;
+    color: var(--blanco);
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.h2-highligth {
+    color: var(--naranja-principal);
+}
+
+.h2-highligth:hover {
+    color: var(--gris-texto);
+}
+
+h2 {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: appear-title-services 5s ease-out forwards;
+}
+
+.h2-show {
+    animation: appear-title-services 5s ease-out forwards;
+}
+
+@keyframes appear-title-services {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.services-main-paragraph {
+    margin-top: 15px;
+    color: var(--blanco);
+    line-height: 1.5;
+    font-size: 15px;
+    margin-bottom: 25px;
+    max-width: 700px;
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;
+}
+
+/*CARDS*/
+
+.service-card {
+    display: flex;
+    width: 100%;
+    margin-top: 30px;
+    padding-left: 90px;
+    padding-right: 90px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card-container {
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    align-content: flex-start;
+    width: 250px;
+    height: 200px;
+    flex: 0 0 250px;
+    border-radius: 15px;
+    padding: 12px 30px;
+    font-size: 15px;
+    text-align: center; 
+    min-width: 200px;
+}
+
+.card-container {
+    background-color: var(--azul-secundario);
+}
+
+.card-container {
+    transition: all 0.3s ease;
+}
+
+.card-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px var(--azul-secundario);
+}
+
+/*TITLES CARDS*/
+
+.title-description {
+    color: var(--gris-texto);
+}
+
+.title-description:hover {
+    color: var(--naranja-oscuro);
+}
+
+.description-service {
+    color: var(--gris-campos);
+}
+
+.icon-service {
+    font-size: 70px;
+}
+
+.icon-service {
+    margin: 20px auto;
+}
 /* =================================
    RESPONSIVE
 ================================= */
