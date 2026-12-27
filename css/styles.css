@@ -3,6 +3,7 @@
 :root {
   --azul-principal: rgb(13, 32, 61);
   --azul-secundario: rgb(16, 38, 70);
+  --azul-service-background: rgb(2, 9, 16);
 
   --naranja-principal: rgb(241, 90, 36);
   --naranja-oscuro: rgb(166, 74, 42);
@@ -216,4 +217,247 @@ h1 {
     z-index: 2;
     height: 45px;
     width: 100%;
+}
+
+/* =================================
+   DECORACIONES DEL HERO
+================================= */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+
+/* NÚMEROS DECORATIVOS */
+
+.number-decoration {
+    position: absolute;
+    color: rgba(255, 255, 255, 0.12);
+    font-size: 75px;
+    font-weight: 300;
+    line-height: 1;
+    pointer-events: none;
+    user-select: none;
+    z-index: 0;
+}
+
+/* Lado izquierdo */
+
+.number-0 {
+    top: 15%;
+    left: 6%;
+}
+
+.number-7 {
+    top: 30%;
+    left: 12%;
+    transform: rotate(10deg);
+}
+
+.number-3 {
+    top: 42%;
+    left: 6%;
+}
+
+/* Lado derecho */
+
+.number-9 {
+    top: 5%;
+    right: 9%;
+}
+
+.number-1 {
+    top: 49%;
+    right: 3%;
+    transform: rotate(-10deg);
+}
+
+.number-5 {
+    top: 68%;
+    right: 4%;
+}
+
+
+/* =================================
+   CÍRCULOS CONCÉNTRICOS
+================================= */
+
+.circle-decoration {
+    position: absolute;
+    width: 530px;
+    height: 530px;
+    top: 66%;
+    right: -255px;
+    transform: translateY(-50%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.circle {
+    position: absolute;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 50%;
+}
+
+/* Círculo exterior */
+
+.circle-one {
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.circle-one {
+    opacity: 0;
+    transform: translateX(20px);
+    animation: appear-circle-one 2.5s ease-out forwards;
+}
+
+@keyframes appear-circle-one{
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Círculo intermedio */
+
+.circle-two {
+    width: 80%;
+    height: 80%;
+    top: 10%;
+    left: 10%;
+}
+
+.circle-two {
+    opacity: 0;
+    transform: translateX(20px);
+    animation: appear-circle-two 2.5s ease-out forwards;
+}
+
+@keyframes appear-circle-two{
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Círculo interior */
+
+.circle-three {
+    width: 60%;
+    height: 60%;
+    top: 20%;
+    left: 20%;
+}
+
+.circle-three {
+    opacity: 0;
+    transform: translateX(20px);
+    animation: appear-circle-three 2.5s ease-out forwards;
+}
+
+@keyframes appear-circle-three{
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =================================
+   PUNTO AZUL
+================================= */
+
+.circle-dot {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background-color: var(--azul-principal);
+    border-radius: 50%;
+
+    top: 8.5%;
+    left: 20%;
+
+    z-index: 2;
+}
+
+
+/* =================================
+   CONTENIDO SOBRE DECORACIONES
+================================= */
+
+.navbar,
+.main-container,
+.line-decoration {
+    position: relative;
+    z-index: 2;
+}
+
+/*SERVICES SECTION*/
+
+.main-services {
+    position: relative;
+    min-width: 100vh;
+    background-color: var(--azul-service-background);
+    overflow: hidden;
+}
+
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+    .number-decoration {
+        font-size: 55px;
+    }
+
+    .circle-decoration {
+        width: 350px;
+        height: 350px;
+        right: -210px;
+    }
+
+    .number-0 {
+        left: 3%;
+    }
+
+    .number-3 {
+        left: 3%;
+    }
+
+    .number-9 {
+        right: 5%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .number-decoration {
+        font-size: 42px;
+    }
+
+    .circle-decoration {
+        width: 280px;
+        height: 280px;
+        right: -190px;
+    }
 }
