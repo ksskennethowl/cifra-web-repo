@@ -483,8 +483,6 @@ h2 {
     display: flex;
     width: 100%;
     margin-top: 30px;
-    padding-left: 90px;
-    padding-right: 90px;
     gap: 20px;
     flex-wrap: wrap;
 }
@@ -496,12 +494,10 @@ h2 {
     align-content: flex-start;
     width: 250px;
     height: 200px;
-    flex: 0 0 250px;
     border-radius: 15px;
     padding: 12px 30px;
     font-size: 15px;
     text-align: center; 
-    min-width: 200px;
 }
 
 .card-container {
