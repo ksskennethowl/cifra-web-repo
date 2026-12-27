@@ -19,3 +19,37 @@ const observer = new IntersectionObserver((entries) => {
 titles.forEach((title) => {
     observer.observe(title);
 });
+
+//MOSTRAR IMAGENES
+function mostrarImagen(numero) {
+
+    const imagenes = {
+        1: "assets/services-image/image-1.webp",
+        2: "assets/services-image/image-2.webp",
+        3: "assets/services-image/image-3.webp",
+        4: "assets/services-image/image-4.webp",
+        5: "assets/services-image/image-5.webp"
+    };
+
+    document.getElementById("imagenModal").src = imagenes[numero];
+
+    document.getElementById("miModal").style.display = "flex";
+}
+
+function cerrarModal() {
+    document.getElementById("miModal").style.display = "none";
+}
+
+window.onclick = function(event) {
+    const modal = document.getElementById("miModal");
+
+    if (event.target === modal) {
+        cerrarModal();
+    }
+};
+
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape") {
+        cerrarModal();
+    }
+});

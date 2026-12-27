@@ -122,7 +122,7 @@
 
         <div class="service-card">
             <!--SERVICIO 1-->
-            <div class="card-container">
+            <div class="card-container" onclick="mostrarImagen(1)">
                 <h3 class="title-description">
                     Asesoría Fiscal y Financiera
                 </h3>
@@ -135,7 +135,7 @@
             </div>
         
         <!--SERVICIO 2-->
-            <div class="card-container">
+            <div class="card-container" onclick="mostrarImagen(2)">
                 <h3 class="title-description">
                     Auditoría
                 </h3>
@@ -148,7 +148,7 @@
             </div>
 
         <!--SERVICIO 3-->
-            <div class="card-container">
+            <div class="card-container" onclick="mostrarImagen(3)">
                 <h3 class="title-description">
                     Impuestos
                 </h3>
@@ -161,7 +161,7 @@
             </div>
 
         <!--SERVICIO 4-->
-            <div class="card-container">
+            <div class="card-container" onclick="mostrarImagen(4)">
                 <h3 class="title-description">
                     Contabilidad
                 </h3>
@@ -174,7 +174,7 @@
             </div>
 
         <!--SERVICIO 5-->
-            <div class="card-container">
+            <div class="card-container" onclick="mostrarImagen(5)">
                 <h3 class="title-description">
                     Soluciones Tecnológicas
                 </h3>
@@ -185,7 +185,15 @@
                     <p>Herramientas que ordenan tu negocio</p>
                 </div>
             </div>
-        </div>      
+        </div>
+        
+        <!--SELECT IMAGE-->
+        <div id="miModal" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal()">&times;</span>
+            <img id="imagenModal" src="" alt="Imagen del servicio">
+        </div>
+</div>
     </section>
 
     <footer class="main-footer">
@@ -230,7 +238,7 @@
         </div>
 
         <div class="container-form">
-            <h2>Hablános de tu negocio</h2>
+            <h2 class="h2-form-title">Hablános de tu negocio</h2>
             <p>Deja tus datos y nos ponemos en contacto contigo</p>
 
             <h3>Contacto</h3>
