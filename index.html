@@ -31,19 +31,19 @@
 <body>
     <header class="hero" id="inicio">
         <nav class="navbar">
-            <ul>
+            <ul class="nav-lists">
                 <li>
-                    <a class="active" href="#">
+                    <a class="active" href="#inicio">
                         Inicio
                     </a>
                 </li>
                 <li>
-                    <a href="#soluciones">
+                    <a class="active" href="#soluciones">
                         Soluciones
                     </a>
                 </li>
                 <li>
-                    <a href="#contactanos">
+                    <a class="active" href="#contactanos">
                         Contáctanos
                     </a>
                 </li>
@@ -51,9 +51,16 @@
         </nav>
 
         <main class="main-container">
+           
+            <!--MAIN LOGO--> 
+            <img 
+            src="assets/logo-cifra-webp.webp" 
+            alt="CIFRA LOGO"
+            loading="lazy"
+            class="main-logo">
+            <p class="description-paragraph">Contabilidad · Impuestos · Finanzas</p>
             <!--H1 Único-->
             <h1>El arte de <span class="h1-highlight">las cifras</span></h1>
-            <p class="description-paragraph">Contabilidad · Impuestos · Finanzas</p>
             <p class="main-paragraph">
                 Impulsamos el crecimiento de emprendedores y empresas de todos los tamaños mediante servicios contables y tributarios confiables, eficientes y transparentes.
             </p>
@@ -66,7 +73,8 @@
                 class="btn-contact"
                 >Contáctanos</a>
 
-                <a href="#soluciones">
+                <a href="#soluciones"
+                class="btn-services">
                     Soluciones
                 </a>
             </div>
@@ -75,7 +83,7 @@
         </div>
     </header>
 
-    <section class="main-services" id="servicios">
+    <section class="main-services" id="soluciones">
        
         <h2>Explora <span class="h2-highligth">nuestras soluciones</span></h2>
 
@@ -191,6 +199,33 @@
             </div>
         </div>
 
+        <div class="container-form">
+            <h2>Hablános de tu negocio</h2>
+            <p>Deja tus datos y nos ponemos en contacto contigo</p>
+
+            <h3>Contacto</h3>
+            <p>+504 8905-9955</p>
+            <p>contacto.cifrahn@gmail.com</p>
+
+            <p>&copy; Todos los derechos reservados.</p>
+            <form action="https://formspree.io/f/xpprkkvz" class="contact-form" method="post">
+                <div class="form-group">
+                    <input type="nombre" name="nombre" placeholder="Nombre" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Correo electrónico" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" name="tel" placeholder="telefono" required>
+                </div>
+                <div class="form-group-area">
+                    <textarea name="mensaje" placeholder="Sobre tu requerimiento"></textarea>
+                </div>
+                <div class="button-send">
+                    <input type="submit" class="btn-btn-send" value="Enviar">
+                </div>
+            </form>
+        </div>
     </footer>
 </body>
 </html>
