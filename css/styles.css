@@ -599,7 +599,8 @@ h2 {
 
 /* FOOTER GENERAL */
 .main-footer {
-    width: 100%;
+    min-width: 100vh;
+    position: relative;
     /*background-color: var(--azul-principal);*/
     background: linear-gradient(to right, var(--azul-service-background), var(--azul-principal));
     font-family: 'Open Sans', sans-serif;
