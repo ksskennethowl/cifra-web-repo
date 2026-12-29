@@ -1178,7 +1178,7 @@ h2 {
 
     .main-footer {
         width: 100%;
-        min-width: 100vh;
+        min-width: 0;
         padding: 35px 18px 40px;
     }
 
