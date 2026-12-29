@@ -865,6 +865,7 @@ h2 {
         min-width: 0;
         min-height: auto;
         overflow: hidden;
+        padding-bottom: 50px;
     }
 
     /* =================================
