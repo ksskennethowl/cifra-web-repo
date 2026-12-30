@@ -537,7 +537,7 @@ h2 {
     justify-content: flex-start;
     align-items: flex-start;
     align-content: flex-start;
-    width: 320px;
+    width: 300px;
     height: 250px;
     border-radius: 15px;
     padding: 12px 30px;
@@ -607,7 +607,18 @@ h2 {
     align-items: center;
 }
 
-.modal-contenido img {
+.modal-contenido {
+    display: block;
+    width: 400px;
+    height: 300px;
+    max-width: 90vw;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 6px;
+    background: linear-gradient(to right, var(--azul-secundario), var(--azul-principal));
+}
+/*Se cambio la imagen por texto en el modal de las cards*/
+/*.modal-contenido img {
     display: block;
     width: auto;
     height: auto;
@@ -615,6 +626,38 @@ h2 {
     max-height: 85vh;
     object-fit: contain;
     border-radius: 6px;
+}
+*/
+
+/*Se agregan dos clases para cards con texto*/
+.h3-modal {
+    color: var(--blanco);
+    padding-top: 20px;
+}
+
+.paragraph-modal {
+    padding-top: 50px;
+    text-align: center;
+    color: var(--blanco);
+    padding-bottom: 50px;
+}
+
+.btn-modal {
+    border-radius: 20px;
+    padding: 12px 30px;
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    min-width: 135px;
+    background-color: var(--naranja-oscuro);
+    color: var(--blanco);
+    transition: 3ms, ease;
+}
+
+.btn-modal:hover {
+    
+    background-color: var(--blanco);
+    color: var(--azul-principal);
 }
 
 .cerrar {
@@ -1156,14 +1199,52 @@ h2 {
         max-height: 90vh;
     }
 
-    .modal-contenido img {
+    .modal-contenido {
+        max-width: 100%;
+        max-height: 80vh;
+        width: 350px;
+        height: 350px;
+        object-fit: contain;
+    }
+    /*Se cambio la imagen por texto en el modal de las cards*/
+    /*.modal-contenido img {
         max-width: 100%;
         max-height: 80vh;
         width: auto;
         height: auto;
         object-fit: contain;
+    }*/
+
+    /*Se agregan dos clases para cards con texto*/
+    .h3-modal {
+        color: var(--blanco);
+        padding-top: 20px;
     }
 
+    .paragraph-modal {
+        padding-top: 50px;
+        text-align: center;
+        color: var(--blanco);
+    }
+
+    .btn-modal {
+        border-radius: 20px;
+        padding: 12px 30px;
+        font-size: 15px;
+        text-decoration: none;
+        font-weight: bold;
+        min-width: 135px;
+        background-color: var(--naranja-oscuro);
+        color: var(--blanco);
+        transition: 3ms, ease;
+    }
+
+    .btn-modal:hover {
+        
+        background-color: var(--blanco);
+        color: var(--azul-principal);
+    }
+   
     .cerrar {
         width: 32px;
         height: 32px;

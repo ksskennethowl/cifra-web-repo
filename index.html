@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CIFRA | Servicios Profesionales | Finanzas | Contabilidad | Impuestos</title>
     <meta name="description" content="Impulsamos el crecimiento de emprendedores y empresas de todos los tamaños mediante servicios contables y tributarios confiables, eficientes y transparentes.">
-    <meta name="keywords" content="
-    Ofrecemos soluciones y servicios integrales diseñados a la medida de tus necesidades, con opciones accesibles y adaptadas a tu presupuesto, para acompañarte en cada etapa del crecimiento de tu negocio.">
+    <meta name="keywords" content="Ofrecemos soluciones y servicios integrales diseñados a la medida de tus necesidades, con opciones accesibles y adaptadas a tu presupuesto, para acompañarte en cada etapa del crecimiento de tu negocio.">
     <meta name="author" content="CIFRA SERVICIOS PROFESIONALES">
     <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.cifra.org.es/">
     <meta name="google-site-verification" content="QwWxizmsgVkzwLQEV5G7y3j6HXeZSkut4vi8nPnZihk" />
     
     <!-- Favicon -->
@@ -17,10 +17,9 @@
 
     <!--OPEN GRAPH-->
     <meta property="og:title" content="CIFRA - Contabilidad | Finanzas | Impuestos">
-    <meta property="og:type" content="https://cifra-web-repo.kelenken-ssolutions.workers.dev/">
-    <meta property="og:url" content="https://cifra-web-repo.kelenken-ssolutions.workers.dev/">
-    <meta property="og:url" content="cifra.org.es">
-    <meta property="og:image" content="">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.cifra.org.es/">
+    <meta property="og:locale" content="es_HN">
 
     <!--LINKS-->
 
@@ -114,7 +113,7 @@
 
       <div class="service-card">
         <!--SERVICIO 1-->
-        <div class="card-container" onclick="mostrarImagen(1)">
+        <div class="card-container" onclick="mostrarInformacion(1)">
           <h3 class="title-description">
             Asesoría Fiscal y Financiera
           </h3>
@@ -122,12 +121,12 @@
             <i class="fa-solid fa-hands-holding-child" style="color: rgb(166, 72, 42);"></i>
           </div>
           <div class="description-service">
-            <p>Asesoría y capacitación acompañamiento a la gerencia y colaboradores en temas contables y fiscales, talleres y capacitación para equipos.</p>
+            <p>Decisiones con números claros.</p>
           </div>
         </div>
 
         <!--SERVICIO 2-->
-        <div class="card-container" onclick="mostrarImagen(2)">
+        <div class="card-container" onclick="mostrarInformacion(2)">
           <h3 class="title-description">
             Auditoría
           </h3>
@@ -135,12 +134,12 @@
             <i class="fa-solid fa-magnifying-glass-dollar" style="color: rgb(166, 72, 42);"></i>
           </div>
           <div class="description-service">
-            <p>Revisión independiente en en auditoría financiera, control interno y auditoría interna.</p>
+            <p>Información confiable para decidir.</p>
           </div>
         </div>
 
         <!--SERVICIO 3-->
-        <div class="card-container" onclick="mostrarImagen(3)">
+        <div class="card-container" onclick="mostrarInformacion(3)">
           <h3 class="title-description">
             Impuestos
           </h3>
@@ -148,12 +147,12 @@
             <i class="fa-solid fa-building-columns" style="color: rgb(166, 72, 42);"></i>
           </div>
           <div class="description-service">
-            <p>Servicios legales y fiscales, atención a fiscalización, descargos, recursos de reposición y trámites ante SAR.</p>
+            <p>Cumple el SAR, sin estrés.</p>
           </div>
         </div>
 
         <!--SERVICIO 4-->
-        <div class="card-container" onclick="mostrarImagen(4)">
+        <div class="card-container" onclick="mostrarInformacion(4)">
           <h3 class="title-description">
             Contabilidad
           </h3>
@@ -161,12 +160,12 @@
             <i class="fa-solid fa-file-invoice-dollar" style="color: rgb(166, 72, 42);"></i>
           </div>
           <div class="description-service">
-            <p>Contabilidad de Outsourcing, registro de diario, registro de facturación, ventas, compras y llevanza de auxiliares.</p>
+            <p>Tu contabilidad al mes, cada día.</p>
           </div>
         </div>
 
         <!--SERVICIO 5-->
-        <div class="card-container" onclick="mostrarImagen(5)">
+        <div class="card-container" onclick="mostrarInformacion(5)">
           <h3 class="title-description">
             Soluciones Tecnológicas
           </h3>
@@ -174,16 +173,19 @@
             <i class="fa-solid fa-cart-plus" style="color: rgb(166, 72, 42);"></i>
           </div>
           <div class="description-service">
-            <p>Venta de QuickBooks sistema cifra RRHH de ventas, operaciones y sistemas a la medida así como Excel hechos para optimización.</p>
+            <p>Herramientas que ordenan tu negocio.</p>
           </div>
         </div>
       </div>
 
-      <!--SELECT IMAGE-->
+      <!--SELECT INFORMATION-->
       <div id="miModal" class="modal">
         <div class="modal-contenido">
           <span class="cerrar" onclick="cerrarModal()">&times;</span>
-          <img id="imagenModal" src="" alt="Imagen del servicio">
+          <h3 class="h3-modal" id="tituloModal"></h3>
+          <p class="paragraph-modal" id="textoModal"></p>
+          <a href="https://wa.me/50489059955" target="_blank" rel="noopener noreferrer" aria-label="Impulsamos el crecimiento de emprendedores y empresas de todos los tamaños mediante servicios contables y tributarios confiables, eficientes y transparentes." class="btn-modal">Contáctanos</a>
+          <!--<img id="imagenModal" src="" alt="Imagen del servicio">-->
         </div>
       </div>
     </section>
